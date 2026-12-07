@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Human Solutions – flere kunder, salg og ledelse | Rune Gerhardsen, Trondheim</title>
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+<link rel="canonical" href="https://humansolutions.no/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 140'%3E%3Crect width='140' height='140' rx='32' fill='%232B1E2F'/%3E%3Cg transform='translate(21 21) scale(.7)'%3E%3Ccircle cx='70' cy='40' r='24' fill='%23E7B8B5'/%3E%3Crect x='22' y='78' width='28' height='28' rx='5' fill='%23FBF7F2'/%3E%3Crect x='56' y='78' width='28' height='28' rx='5' fill='%23FBF7F2'/%3E%3Crect x='90' y='78' width='28' height='28' rx='5' fill='%23FBF7F2'/%3E%3Crect x='56' y='112' width='28' height='28' rx='5' fill='%23C9B3C0'/%3E%3C/g%3E%3C/svg%3E">
+<meta name="description" content="Human Solutions hjelper gründere å få flere kunder, og ledere og selgere å lykkes. Rune Gerhardsen – 32 år med salg og ledelse.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: varm, trygg og konkret – en erfaren rådgiver som snakker rett fram
+   IDEA: logo D – mennesket som står på byggesteinene; hver tjeneste er en kloss
+   PICTURE: stort menneskesymbol som bygges opp kloss for kloss, med de tre tjenestene som klosser
+   COLOUR and TYPE: plomme #2B1E2F, rosa #A8435A, blush #E7B8B5 på kremhvit; Space Grotesk + Inter
+   LAYOUT: toppband i plomme, deretter lyse band; stables under 760px */
+:root{color-scheme:light dark;--bg:light-dark(#FBF7F2,#1E1521);--alt:light-dark(#F3E9E4,#2B1E2F);--ink:light-dark(#2B1E2F,#FBF7F2);--txt:light-dark(#5A4A55,#E2D3DB);--plum:#2B1E2F;--rose:light-dark(#A8435A,#E7B8B5);--blush:#E7B8B5;--line:light-dark(#E6D8D2,#4A3350);--card:light-dark(#FFFFFF,#2B1E2F)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Arial,sans-serif;color:var(--ink);line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,46px);font-weight:700}h3{font-size:24px;font-weight:700}
+a{color:var(--rose)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20px)}
+.band{padding:clamp(56px,8vw,104px) 0}
+.eyebrow{font-size:15px;font-weight:600;color:var(--rose);margin:0 0 12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 26px;border-radius:999px;font-weight:600;text-decoration:none;white-space:nowrap}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--blush);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* FANER: fast fanerad øverst, markerer aktiv seksjon */
+.tabs{position:sticky;top:0;z-index:50;background:#22172A;border-bottom:1px solid rgba(231,184,181,.25)}
+.tabrow{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabrow::-webkit-scrollbar{display:none}
+.tabs a{flex:none;display:flex;align-items:center;min-height:52px;padding:0 16px;color:#E9DCE2;text-decoration:none;font-weight:500;font-size:15px;white-space:nowrap;border-bottom:3px solid transparent;transition:color .2s,border-color .2s,background .2s}
+.tabs a:hover{color:#FBF7F2;background:rgba(251,247,242,.06)}
+.tabs a[aria-current="page"]{color:#FBF7F2;font-weight:700;border-bottom-color:#E7B8B5;background:rgba(168,67,90,.28)}
+.tabs a:focus-visible{outline:3px solid var(--blush);outline-offset:-3px}
+section[id],#top{scroll-margin-top:64px}
+html{scroll-behavior:smooth}
+@media(max-width:760px){.tabs a{padding:0 13px;font-size:14px;min-height:48px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 140 140">
+    <circle cx="70" cy="40" r="24" fill="var(--m-head,#E7B8B5)"/>
+    <rect x="22" y="78" width="28" height="28" rx="5" fill="var(--m-block,#FBF7F2)"/>
+    <rect x="56" y="78" width="28" height="28" rx="5" fill="var(--m-block,#FBF7F2)"/>
+    <rect x="90" y="78" width="28" height="28" rx="5" fill="var(--m-block,#FBF7F2)"/>
+    <rect x="56" y="112" width="28" height="28" rx="5" fill="var(--m-base,#C9B3C0)"/>
+  </symbol>
+</svg>
+
+<style>
+.top{background:var(--plum);color:#E9DCE2}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:#FBF7F2}
+.brand .tile{width:64px;height:64px;border-radius:16px;background:#A8435A;display:grid;place-items:center;flex:none}
+.brand .word{width:290px;height:auto;display:block}
+@media(max-width:420px){.brand .tile{width:52px;height:52px;border-radius:13px}.brand .word{width:220px}}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px}
+.links a{color:#E9DCE2;text-decoration:none;font-weight:500;font-size:16px}
+.links a:hover{color:#FBF7F2}
+.links .btn{background:#FBF7F2;color:#2B1E2F;min-height:44px;padding:10px 20px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center;padding:clamp(40px,6vw,80px) 0 clamp(56px,7vw,96px)}
+.hero .eyebrow{color:#E7B8B5}
+.hero h1{color:#FBF7F2;font-size:clamp(40px,6vw,64px);font-weight:700;margin-bottom:22px}
+.hero p.lead{font-size:20px;color:#E9DCE2;max-width:34em;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.cta .pri{background:#A8435A;color:#FBF7F2}.cta .pri:hover{background:#B9506A}
+.cta .sec{border:2px solid #E7B8B5;color:#FBF7F2}
+.build{position:relative;aspect-ratio:1/1;max-width:500px;width:100%;justify-self:center}
+.build svg{width:100%;height:100%;overflow:visible}
+.build .blk{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.build .b2{animation-delay:.15s}.build .b3{animation-delay:.3s}.build .b4{animation-delay:.45s}.build .hd{animation:rise .7s .65s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}}
+.build text{font-family:Inter,sans-serif;font-size:15px;font-weight:600}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.build{max-width:340px}}
+</style>
+<nav class="tabs" aria-label="Hovedmeny">
+  <div class="wrap tabrow">
+    <a href="#top" data-s="top" aria-current="page">Hjem</a>
+    <a href="#tjenester" data-s="tjenester">Tjenester</a>
+    <a href="#veien" data-s="veien">Veien til suksess</a>
+    <a href="#foredrag" data-s="foredrag">Foredrag</a>
+    <a href="#kurs" data-s="kurs">Kurs</a>
+    <a href="#om" data-s="om">Om Rune</a>
+    <a href="#kontakt" data-s="kontakt">Kontakt</a>
+  </div>
+</nav>
+<header class="top">
+  <div class="wrap">
+    <div class="nav">
+      <a class="brand" href="#top" id="top" aria-label="Human Solutions – Menneskelige løsninger for en digital verden">
+        <span class="tile"><svg width="40" height="40" viewBox="0 0 140 140" aria-hidden="true"><circle cx="70" cy="40" r="24" fill="#FBF7F2"/><rect x="22" y="78" width="28" height="28" rx="5" fill="#2B1E2F"/><rect x="56" y="78" width="28" height="28" rx="5" fill="#2B1E2F"/><rect x="90" y="78" width="28" height="28" rx="5" fill="#2B1E2F"/><rect x="56" y="112" width="28" height="28" rx="5" fill="#6B4060"/></svg></span>
+        <svg class="word" viewBox="0 0 380 82" aria-hidden="true"><text x="0" y="38" textLength="140" lengthAdjust="spacingAndGlyphs" font-family="'Space Grotesk', Arial, sans-serif" font-size="44" font-weight="700" fill="#FBF7F2">Human</text><text x="154" y="38" textLength="226" lengthAdjust="spacingAndGlyphs" font-family="'Space Grotesk', Arial, sans-serif" font-size="44" font-weight="400" fill="#FBF7F2">Solutions</text><text x="0" y="74" textLength="380" lengthAdjust="spacing" font-family="'Inter', Arial, sans-serif" font-size="16" font-weight="500" fill="#E9DCE2">Menneskelige løsninger for en digital verden</text></svg>
+      </a>
+    </div>
+    <div class="hero">
+      <div>
+        <p class="eyebrow">32 år med salg og ledelse</p>
+        <h1>Flere kunder. Sterkere selgere. Tryggere ledere.</h1>
+        <p class="lead">Human Solutions hjelper gründere å få flere betalende kunder, og bedrifter å løfte salg og ledelse – med erfaring fra butikkgulvet, salgssjefstolen og styrerommet.</p>
+        <div class="cta">
+          <a class="btn pri" href="https://calendly.com/rune-s-gerhardsen/vekstsamtale-veien-til-suksess">Book en gratis vekstsamtale</a>
+          <a class="btn sec" href="#tjenester">Se hva vi tilbyr</a>
+        </div>
+      </div>
+      <div class="build" role="img" aria-label="Menneskesymbolet fra logoen, bygget av tre klosser: Veien til suksess, foredrag og kurs">
+        <svg viewBox="0 0 400 400">
+          <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF7F2"/><stop offset="1" stop-color="#E9DCE2"/></linearGradient></defs>
+          <ellipse cx="200" cy="384" rx="170" ry="12" fill="#000" opacity=".25"/>
+          <g class="blk b4"><rect x="140" y="276" width="120" height="100" rx="18" fill="#6B4060"/><rect x="140" y="276" width="120" height="8" rx="4" fill="#8A5A7C"/></g>
+          <g class="blk b1"><rect x="10" y="160" width="120" height="104" rx="18" fill="url(#g)"/><text x="70" y="218" text-anchor="middle" fill="#2B1E2F">Veien til</text><text x="70" y="238" text-anchor="middle" fill="#2B1E2F">suksess</text></g>
+          <g class="blk b2"><rect x="140" y="160" width="120" height="104" rx="18" fill="url(#g)"/><text x="200" y="228" text-anchor="middle" fill="#2B1E2F">Foredrag</text></g>
+          <g class="blk b3"><rect x="270" y="160" width="120" height="104" rx="18" fill="url(#g)"/><text x="330" y="228" text-anchor="middle" fill="#2B1E2F">Kurs</text></g>
+          <g class="hd"><circle cx="200" cy="74" r="66" fill="#E7B8B5"/><circle cx="178" cy="54" r="22" fill="#FBF7F2" opacity=".35"/></g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px;display:flex;flex-direction:column;gap:12px}
+.svc .ic{width:48px;height:48px;border-radius:13px;background:var(--plum);display:grid;place-items:center}
+.svc .ic span{width:20px;height:20px;border-radius:5px;background:var(--blush)}
+.svc p{margin:0}
+.svc .for{font-size:14px;font-weight:600;color:var(--rose)}
+.svc a{margin-top:auto;font-weight:600}
+.intro{max-width:44em;font-size:19px;margin:16px 0 0}
+@media(max-width:860px){.grid3{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="tjenester">
+  <div class="wrap">
+    <p class="eyebrow">Tjenester</p>
+    <h2>Tre måter vi kan hjelpe deg på</h2>
+    <p class="intro">Felles for alt vi gjør: salg handler om mennesker. Vi kombinerer moderne verktøy med det som alltid har virket – gode samtaler, tydelige mål og oppfølging.</p>
+    <div class="grid3">
+      <article class="svc"><div class="ic"><span></span></div><p class="for">For coacher, terapeuter og gründere</p><h3>Veien til suksess</h3><p>Annonser og en enkel tunnel som gir deg bookede samtaler – og salgstrening som gjør samtalene om til kunder.</p><a href="#veien">Les mer om Veien til suksess →</a></article>
+      <article class="svc"><div class="ic"><span></span></div><p class="for">For bedrifter, konferanser og nettverk</p><h3>Foredrag</h3><p>Engasjerende foredrag om salg, ledelse og kundeopplevelse – med historier og læring fra 32 år i praksis.</p><a href="#foredrag">Les mer om foredrag →</a></article>
+      <article class="svc"><div class="ic"><span></span></div><p class="for">For ledere, salgsteam og selvstendige</p><h3>Kurs</h3><p>Salgskurs og lederutvikling: salgssamtalen, oppfølging, å lede mennesker og å gjøre mål om til handling.</p><a href="#kurs">Les mer om kursene →</a></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.veien{background:var(--alt)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.steps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:12px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;background:var(--card);border-radius:16px;padding:16px 18px;border:1px solid var(--line)}
+.steps li::before{counter-increment:s;content:counter(s);width:44px;height:44px;border-radius:12px;background:var(--plum);color:var(--blush);display:grid;place-items:center;font:700 20px "Space Grotesk",sans-serif}
+.steps b{color:var(--ink);display:block}
+.pk{display:grid;gap:12px}
+.pack{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.pack h3{font-size:21px}.pack .pr{font:700 21px "Space Grotesk",sans-serif;color:var(--ink);white-space:nowrap;text-align:right}
+.pack p{grid-column:1/-1;margin:0;font-size:16px}
+.pack.hl{background:var(--plum);border-color:var(--plum)}.pack.hl h3,.pack.hl .pr{color:#FBF7F2}.pack.hl p{color:#E9DCE2}
+.note{font-size:15px;margin:14px 0 0}
+.beta{margin-top:22px;background:var(--rose);color:#FBF7F2;border-radius:18px;padding:22px 24px}
+.beta b{font-family:"Space Grotesk",sans-serif;font-size:21px;display:block;margin-bottom:4px}
+.beta p{margin:0 0 14px}.beta .btn{background:#FBF7F2;color:#2B1E2F}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .beta{color:#2B1E2F}}
+:root[data-theme=dark] .beta{color:#2B1E2F}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band veien" id="veien">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Veien til suksess</p>
+      <h2>Byrået gir deg klikk. Vi gir deg kunder.</h2>
+      <p class="intro">Du er god på faget ditt. Vi hjelper deg å bli like god på å få kunder – uten at du må bruke tiden din på annonser og teknikk.</p>
+      <ol class="steps">
+        <li><span><b>Annonsen</b>treffer drømmeklienten din med hennes egne ord.</span></li>
+        <li><span><b>Landingssiden</b>stiller noen få spørsmål som finner de varme henvendelsene.</span></li>
+        <li><span><b>Samtalen</b>bookes rett i kalenderen din. Du får svarene på forhånd.</span></li>
+        <li><span><b>Kunden</b>sier ja – fordi du har lært deg en salgssamtale som føles naturlig.</span></li>
+      </ol>
+    </div>
+    <div>
+      <div class="pk">
+        <div class="pack"><h3>Start</h3><span class="pr">5 000 kr</span><p>Annonser og landingsside som gir bookede samtaler, rapport hver måned.</p></div>
+        <div class="pack hl"><h3>Vekst</h3><span class="pr">10 000 kr</span><p>Alt i Start, pluss e-postserie som følger opp nye leads, og egen salgsside.</p></div>
+        <div class="pack"><h3>Etablert</h3><span class="pr">12–15 000 kr</span><p>Flere kanaler, innhold og salgstrening for teamet ditt.</p></div>
+      </div>
+      <p class="note">Priser per måned, ekskl. mva. Annonsebudsjettet betaler du direkte. Alt settes opp i dine egne kontoer – du eier alt.</p>
+      <div class="beta"><b>Vi tar inn betakunder nå</b><p>Et fåtall gründere får Start-pakken til halv pris i tre måneder, mot tilbakemeldinger underveis.</p><a class="btn" href="https://calendly.com/rune-s-gerhardsen/vekstsamtale-veien-til-suksess">Book en gratis vekstsamtale</a></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.topic{border-top:4px solid var(--rose);padding-top:16px}
+.topic p{margin:8px 0 0}
+.fmt{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.fmt span{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px;font-weight:500;color:var(--ink)}
+@media(max-width:860px){.topics{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="foredrag">
+  <div class="wrap">
+    <p class="eyebrow">Foredrag</p>
+    <h2>Foredrag som gir energi – og noe å ta med hjem</h2>
+    <p class="intro">Fra kjøpmann til salgssjef og rekrutterer: Rune deler det han har lært om å skape resultater gjennom mennesker. Foredragene tilpasses publikum og anledning.</p>
+    <div class="topics">
+      <div class="topic"><h3>Salg som bygger relasjoner</h3><p>Hvorfor de beste selgerne lytter mest – og hvordan du bygger tillit som varer.</p></div>
+      <div class="topic"><h3>Ledelse som løfter folk</h3><p>Å se potensialet i hver medarbeider, og gi dem rom til å vokse.</p></div>
+      <div class="topic"><h3>Kunden i sentrum</h3><p>Fra butikkgulvet til styrerommet: kundeopplevelsen avgjør alt.</p></div>
+    </div>
+    <div class="fmt" aria-label="Formater"><span>Konferanser</span><span>Kick-off og samlinger</span><span>Nettverk og foreninger</span><span>30–60 minutter</span><span>Pris etter avtale</span></div>
+  </div>
+</section>
+
+<style>
+.kurs{background:var(--alt)}
+.kgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.learn{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+.learn li{display:flex;gap:12px;align-items:flex-start}
+.learn li::before{content:"";width:14px;height:14px;border-radius:4px;background:var(--rose);flex:none;margin-top:7px}
+.kcard{background:var(--plum);border-radius:24px;padding:clamp(26px,4vw,40px);color:#E9DCE2}
+.kcard h3{color:#FBF7F2;margin-bottom:14px}
+.kcard dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:10px 16px;margin:0}
+.kcard dt{color:#E7B8B5;font-weight:600}.kcard dd{margin:0}
+.kcard .btn{margin-top:24px;background:#A8435A;color:#FBF7F2}
+@media(max-width:860px){.kgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band kurs" id="kurs">
+  <div class="wrap kgrid">
+    <div>
+      <p class="eyebrow">Kurs</p>
+      <h2>Salgskurs og lederutvikling du kan bruke dagen etter</h2>
+      <p class="intro">Bygget på erfaring fra rundt 300 kurs i salg og ledelse. Kurset tar utgangspunkt i øvelser og ekte situasjoner fra deltakernes egen hverdag.</p>
+      <h3 style="margin-top:26px">Salgskurs</h3>
+      <ul class="learn">
+        <li>Salgssamtalen steg for steg – fra første spørsmål til ja</li>
+        <li>Å si prisen med trygghet, og møte innvendinger</li>
+        <li>Oppfølging som gir flere kunder uten å mase</li>
+      </ul>
+      <h3 style="margin-top:26px">Lederutvikling</h3>
+      <ul class="learn">
+        <li>Å se og utvikle hver enkelt medarbeider</li>
+        <li>Tydelige mål som blir til konkrete handlinger</li>
+        <li>Krevende samtaler og konfliktløsning</li>
+        <li>Team som tar ansvar og løfter hverandre</li>
+      </ul>
+    </div>
+    <div class="kcard">
+      <h3>Slik kan kurset se ut</h3>
+      <dl>
+        <dt>For hvem</dt><dd>Ledere, salgsteam, butikkansatte og gründere</dd>
+        <dt>Varighet</dt><dd>Halv dag eller hel dag</dd>
+        <dt>Sted</dt><dd>Hos dere, eller på nett</dd>
+        <dt>Innhold</dt><dd>Tilpasset deres mål – rollespill og øvelser fra egen bransje</dd>
+        <dt>Pris</dt><dd>Etter avtale</dd>
+      </dl>
+      <a class="btn" href="#kontakt">Spør om kurs for ditt team</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.om{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:start}
+.photo{margin:0;position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:var(--plum);box-shadow:16px 16px 0 var(--blush)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.photo figcaption{position:absolute;right:12px;bottom:10px;font-size:13px;color:#FBF7F2;background:rgba(43,30,47,.55);padding:2px 8px;border-radius:6px}
+.tl{list-style:none;padding:0;margin:26px 0 0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 20px 24px}
+.tl li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:3px;background:var(--rose)}
+.tl b{color:var(--ink);display:block}
+.tl span{font-size:15px}
+@media(max-width:860px){.om{grid-template-columns:minmax(0,1fr)}.photo{max-width:340px}}
+</style>
+<section class="band" id="om">
+  <div class="wrap om">
+    <figure class="photo"><img src="rune.jpg" alt="Rune Gerhardsen, smilende i hvit skjorte" width="900" height="1125"><figcaption>Foto: Mille Gran</figcaption></figure>
+    <div>
+      <p class="eyebrow">Om Rune Gerhardsen</p>
+      <h2>32 år med salg og ledelse – og like nysgjerrig på mennesker</h2>
+      <p class="intro">Rune startet i salg som 20-åring og ble leder året etter. Siden 2014 har han drevet Human Solutions og holdt rundt 300 kurs i salg og ledelse – alltid med praktiske verktøy som kan brukes i arbeidshverdagen. Han hjelper ledere og medarbeidere å utvikle ferdighetene sine, styrke kunderelasjonene og gjøre mål om til konkrete handlinger.</p>
+      <p class="intro" style="font-size:17px">Utenom jobben trener Rune mye, og CrossFit er en fast del av hverdagen. Den samme innstillingen tar han med inn i arbeidet: små steg, gjort hver dag, gir store resultater.</p>
+      <ul class="tl">
+        <li><b>Eier og daglig leder, Human Solutions · 2014–i dag</b><span>Rådgivning, kurs og konsulentoppdrag innen salg, ledelse og medarbeiderutvikling.</span></li>
+        <li><b>Partner i executive search · 2024–2026</b><span>Rekruttering og headhunting av ledere, med vekt på riktig match mellom leder, organisasjon og kultur.</span></li>
+        <li><b>Area Sales Manager, IWG · 2019–2024</b><span>Salg og drift av to lokasjoner i Trondheim med eget team. Bygget opp en lokasjon fra oppstart til full utleie det første året, og nådde salgsbudsjettet hvert år.</span></li>
+        <li><b>Kjøpmann, REMA 1000 Kløfta · 2002–2007</b><span>Fullt ansvar for en butikk med rundt 60 millioner i omsetning og 15–20 ansatte. To av butikklederne hans er i dag kjøpmenn selv.</span></li>
+        <li><b>Styreverv</b><span>Styremedlem i Ranheim Idrettslag og Ranheim Håndball, med sponsoransvar. Tidligere styreleder i Markaplassen barnehage, der økonomien ble snudd til overskudd.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.kontakt{background:var(--plum);color:#E9DCE2}
+.kontakt h2{color:#FBF7F2}.kontakt .eyebrow{color:#E7B8B5}
+.kgrid2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.cards{display:grid;gap:12px}
+.cc{display:flex;align-items:center;gap:16px;background:#3A2A3F;border-radius:16px;padding:18px 20px;color:#FBF7F2;text-decoration:none}
+.cc small{display:block;color:#C9B3C0;font-size:14px}
+.cc b{font-size:19px;white-space:nowrap}
+.cc .dot{width:40px;height:40px;border-radius:11px;background:#A8435A;flex:none;display:grid;place-items:center}
+.copy{background:none;border:1px solid #6B4060;color:#E9DCE2;border-radius:999px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer;margin-left:auto;min-height:36px}
+.kontakt .btn{background:#A8435A;color:#FBF7F2;margin-top:26px}
+</style>
+<section class="band kontakt" id="kontakt">
+  <div class="wrap kgrid2">
+    <div>
+      <p class="eyebrow">Kontakt</p>
+      <h2>La oss ta en prat</h2>
+      <p class="intro" style="color:#E9DCE2">Lurer du på om Veien til suksess passer for deg, eller vil du ha et foredrag eller kurs? Book en gratis samtale på 20 minutter, eller ta kontakt direkte.</p>
+      <a class="btn" href="https://calendly.com/rune-s-gerhardsen/vekstsamtale-veien-til-suksess">Book en gratis vekstsamtale</a>
+    </div>
+    <div class="cards">
+      <a class="cc" href="tel:+4793228508"><span class="dot"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#FBF7F2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><small>Telefon</small><b>932 28 508</b></span></a>
+      <div class="cc"><span class="dot"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#FBF7F2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>E-post</small><b><a href="mailto:rune@humansolutions.no" style="color:#FBF7F2;text-decoration:none">rune@humansolutions.no</a></b></span><button class="copy" id="cp" type="button">Kopier</button></div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:#1E1521;color:#C9B3C0;font-size:14px;padding:26px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+footer a{color:#E7B8B5}
+@media(max-width:760px){.kgrid2{grid-template-columns:minmax(0,1fr)}.cc b{white-space:normal;overflow-wrap:anywhere;font-size:17px}.cc{flex-wrap:wrap}}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Human Solutions · Org.nr. 934 042 352 · <a href="personvern.html">Personvern</a></span>
+    <span><a href="#top">Til toppen ↑</a></span>
+  </div>
+</footer>
+
+<script>
+{
+  const b=document.getElementById('cp');
+  b.addEventListener('click',()=>{
+    navigator.clipboard.writeText('rune@humansolutions.no').then(()=>{b.textContent='Kopiert'},()=>{b.textContent='Merk og kopier'});
+  });
+}
+</script>
+<script>
+{
+  const tabs=[...document.querySelectorAll('.tabs a')];
+  const row=document.querySelector('.tabrow');
+  const secs=tabs.map(a=>a.dataset.s==='top'?document.querySelector('header.top'):document.getElementById(a.dataset.s));
+  let cur=null,tick=false;
+  function upd(){
+    tick=false;
+    const y=80;let i=0;
+    secs.forEach((el,k)=>{if(el&&el.getBoundingClientRect().top<=y)i=k;});
+    if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)i=secs.length-1;
+    if(i===cur)return;cur=i;
+    tabs.forEach((a,k)=>{if(k===i)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
+    const a=tabs[i];row.scrollTo({left:a.offsetLeft-(row.clientWidth-a.offsetWidth)/2,behavior:'smooth'});
+  }
+  window.addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(upd);}},{passive:true});
+  window.addEventListener('resize',upd);upd();
+}
+</script>
+<script src="samtykke.js"></script>
+</body>
+</html>
