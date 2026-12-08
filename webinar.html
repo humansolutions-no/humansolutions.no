@@ -217,7 +217,7 @@ footer a{color:#E7B8B5}
 <footer>
   <div class="wrap">
     <span>© 2026 Human Solutions · Org.nr. 934 042 352 · <a href="personvern.html">Personvern</a></span>
-    <span><a href="mailto:rune@humansolutions.no">rune@humansolutions.no</a> · 932 28 508</span>
+    <span><a href="mailto:post@humansolutions.no">post@humansolutions.no</a> · 932 28 508</span>
   </div>
 </footer>
 
@@ -238,7 +238,7 @@ footer a{color:#E7B8B5}
     const tl=f.telefon.value.trim();if(tl)d.append('fields[phone]',tl);
     d.append('ml-submit','1');d.append('anticsrf','true');
     const go=()=>{location.href='takk.html';};
-    fetch(ML,{method:'POST',body:d,mode:'no-cors'}).then(go,()=>{btn.disabled=false;btn.textContent='Meld meg på – gratis';err.textContent='Noe gikk galt. Prøv igjen, eller send en e-post til rune@humansolutions.no.';});
+    fetch(ML,{method:'POST',body:d,mode:'no-cors'}).then(go,()=>{btn.disabled=false;btn.textContent='Meld meg på – gratis';err.textContent='Noe gikk galt. Prøv igjen, eller send en e-post til post@humansolutions.no.';});
   });
 }
 </script>

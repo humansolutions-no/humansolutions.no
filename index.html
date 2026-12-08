@@ -316,7 +316,7 @@ html{scroll-behavior:smooth}
     </div>
     <div class="cards">
       <a class="cc" href="tel:+4793228508"><span class="dot"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#FBF7F2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><small>Telefon</small><b>932 28 508</b></span></a>
-      <div class="cc"><span class="dot"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#FBF7F2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>E-post</small><b><a href="mailto:rune@humansolutions.no" style="color:#FBF7F2;text-decoration:none">rune@humansolutions.no</a></b></span><button class="copy" id="cp" type="button">Kopier</button></div>
+      <div class="cc"><span class="dot"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#FBF7F2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>E-post</small><b><a href="mailto:post@humansolutions.no" style="color:#FBF7F2;text-decoration:none">post@humansolutions.no</a></b></span><button class="copy" id="cp" type="button">Kopier</button></div>
     </div>
   </div>
 </section>
@@ -338,7 +338,7 @@ footer a{color:#E7B8B5}
 {
   const b=document.getElementById('cp');
   b.addEventListener('click',()=>{
-    navigator.clipboard.writeText('rune@humansolutions.no').then(()=>{b.textContent='Kopiert'},()=>{b.textContent='Merk og kopier'});
+    navigator.clipboard.writeText('post@humansolutions.no').then(()=>{b.textContent='Kopiert'},()=>{b.textContent='Merk og kopier'});
   });
 }
 </script>
