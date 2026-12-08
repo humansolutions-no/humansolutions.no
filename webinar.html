@@ -237,8 +237,16 @@ footer a{color:#E7B8B5}
     d.append('fields[name]',fn);d.append('fields[email]',em);d.append('fields[rolle]',f.rolle.value);
     const tl=f.telefon.value.trim();if(tl)d.append('fields[phone]',tl);
     d.append('ml-submit','1');d.append('anticsrf','true');
-    const go=()=>{location.href='takk.html';};
-    fetch(ML,{method:'POST',body:d,mode:'no-cors'}).then(go,()=>{btn.disabled=false;btn.textContent='Meld meg på – gratis';err.textContent='Noe gikk galt. Prøv igjen, eller send en e-post til post@humansolutions.no.';});
+    const fail=(msg)=>{btn.disabled=false;btn.textContent='Meld meg på – gratis';err.textContent=msg||'Noe gikk galt. Prøv igjen, eller send en e-post til post@humansolutions.no.';};
+    /* Gå til takkesiden bare når MailerLite bekrefter at påmeldingen er registrert. */
+    fetch(ML,{method:'POST',body:d})
+      .then(r=>r.json())
+      .then(j=>{
+        if(j&&j.success){location.href='takk.html';return;}
+        const f2=j&&j.errors&&j.errors.fields?Object.keys(j.errors.fields):[];
+        fail(f2.includes('email')?'Sjekk at e-postadressen er riktig, og prøv igjen.':f2.includes('phone')?'Sjekk telefonnummeret, eller la feltet stå tomt, og prøv igjen.':'');
+      })
+      .catch(()=>fail());
   });
 }
 </script>
