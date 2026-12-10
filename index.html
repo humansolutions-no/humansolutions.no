@@ -7,7 +7,7 @@
 <meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
 <link rel="canonical" href="https://humansolutions.no/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 140'%3E%3Crect width='140' height='140' rx='32' fill='%232B1E2F'/%3E%3Cg transform='translate(21 21) scale(.7)'%3E%3Ccircle cx='70' cy='40' r='24' fill='%23E7B8B5'/%3E%3Crect x='22' y='78' width='28' height='28' rx='5' fill='%23FBF7F2'/%3E%3Crect x='56' y='78' width='28' height='28' rx='5' fill='%23FBF7F2'/%3E%3Crect x='90' y='78' width='28' height='28' rx='5' fill='%23FBF7F2'/%3E%3Crect x='56' y='112' width='28' height='28' rx='5' fill='%23C9B3C0'/%3E%3C/g%3E%3C/svg%3E">
-<meta name="description" content="Human Solutions hjelper gründere å få flere kunder, og ledere og selgere å lykkes. Rune Gerhardsen – 32 år med salg og ledelse.">
+<meta name="description" content="Human Solutions hjelper coacher og terapeuter å fylle kalenderen, og ledere og selgere å lykkes. Rune Gerhardsen – 32 år med salg og ledelse.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -73,13 +73,19 @@ html{scroll-behavior:smooth}
 .cta{display:flex;flex-wrap:wrap;gap:14px}
 .cta .pri{background:#A8435A;color:#FBF7F2}.cta .pri:hover{background:#B9506A}
 .cta .sec{border:2px solid #E7B8B5;color:#FBF7F2}
+.heroimg{margin:0;justify-self:center;width:100%;max-width:440px;aspect-ratio:4/5;border-radius:26px;overflow:hidden;box-shadow:18px 18px 0 #A8435A}
+.heroimg img{width:100%;height:100%;object-fit:cover;display:block}
+.wstrip{background:#A8435A;color:#FBF7F2}
+.wstrip .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:18px;padding-bottom:18px}
+.wstrip p{margin:0;font-size:18px}.wstrip b{font-family:"Space Grotesk",sans-serif}
+.wstrip .btn{background:#FBF7F2;color:#2B1E2F;min-height:44px}
 .build{position:relative;aspect-ratio:1/1;max-width:500px;width:100%;justify-self:center}
 .build svg{width:100%;height:100%;overflow:visible}
 .build .blk{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
 .build .b2{animation-delay:.15s}.build .b3{animation-delay:.3s}.build .b4{animation-delay:.45s}.build .hd{animation:rise .7s .65s cubic-bezier(.2,.8,.2,1) both}
 @keyframes rise{from{opacity:0;transform:translateY(40px)}}
 .build text{font-family:Inter,sans-serif;font-size:15px;font-weight:600}
-@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.build{max-width:340px}}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.heroimg{max-width:320px}}
 </style>
 <nav class="tabs" aria-label="Hovedmeny">
   <div class="wrap tabrow">
@@ -104,26 +110,18 @@ html{scroll-behavior:smooth}
       <div>
         <p class="eyebrow">32 år med salg og ledelse</p>
         <h1>Flere kunder. Sterkere selgere. Tryggere ledere.</h1>
-        <p class="lead">Human Solutions hjelper gründere å få flere betalende kunder, og bedrifter å løfte salg og ledelse – med erfaring fra butikkgulvet, salgssjefstolen og styrerommet.</p>
+        <p class="lead">Human Solutions hjelper coacher og terapeuter å fylle kalenderen, og bedrifter å løfte salg og ledelse.</p>
         <div class="cta">
           <a class="btn pri" href="https://calendly.com/rune-s-gerhardsen/vekstsamtale-veien-til-suksess">Book en gratis vekstsamtale</a>
           <a class="btn sec" href="#tjenester">Se hva vi tilbyr</a>
         </div>
       </div>
-      <div class="build" role="img" aria-label="Menneskesymbolet fra logoen, bygget av tre klosser: Veien til suksess, foredrag og kurs">
-        <svg viewBox="0 0 400 400">
-          <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF7F2"/><stop offset="1" stop-color="#E9DCE2"/></linearGradient></defs>
-          <ellipse cx="200" cy="384" rx="170" ry="12" fill="#000" opacity=".25"/>
-          <g class="blk b4"><rect x="140" y="276" width="120" height="100" rx="18" fill="#6B4060"/><rect x="140" y="276" width="120" height="8" rx="4" fill="#8A5A7C"/></g>
-          <g class="blk b1"><rect x="10" y="160" width="120" height="104" rx="18" fill="url(#g)"/><text x="70" y="218" text-anchor="middle" fill="#2B1E2F">Veien til</text><text x="70" y="238" text-anchor="middle" fill="#2B1E2F">suksess</text></g>
-          <g class="blk b2"><rect x="140" y="160" width="120" height="104" rx="18" fill="url(#g)"/><text x="200" y="228" text-anchor="middle" fill="#2B1E2F">Foredrag</text></g>
-          <g class="blk b3"><rect x="270" y="160" width="120" height="104" rx="18" fill="url(#g)"/><text x="330" y="228" text-anchor="middle" fill="#2B1E2F">Kurs</text></g>
-          <g class="hd"><circle cx="200" cy="74" r="66" fill="#E7B8B5"/><circle cx="178" cy="54" r="22" fill="#FBF7F2" opacity=".35"/></g>
-        </svg>
+      <figure class="heroimg"><img src="rune-webinar.jpg" alt="Rune Gerhardsen ved skrivebordet" width="900" height="1125"></figure>
       </div>
     </div>
   </div>
 </header>
+<div class="wstrip"><div class="wrap"><p><b>Gratis webinar onsdag 13. januar kl. 19.00:</b> Fra fagperson til full kalender</p><a class="btn" href="webinar.html">Meld deg på</a></div></div>
 
 <style>
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}
@@ -140,9 +138,9 @@ html{scroll-behavior:smooth}
   <div class="wrap">
     <p class="eyebrow">Tjenester</p>
     <h2>Tre måter vi kan hjelpe deg på</h2>
-    <p class="intro">Felles for alt vi gjør: salg handler om mennesker. Vi kombinerer moderne verktøy med det som alltid har virket – gode samtaler, tydelige mål og oppfølging.</p>
+    <p class="intro">Felles for alt vi gjør: salg handler om mennesker.</p>
     <div class="grid3">
-      <article class="svc"><div class="ic"><span></span></div><p class="for">For coacher, terapeuter og gründere</p><h3>Veien til suksess</h3><p>Annonser og en enkel tunnel som gir deg bookede samtaler – og salgstrening som gjør samtalene om til kunder.</p><a href="#veien">Les mer om Veien til suksess →</a></article>
+      <article class="svc"><div class="ic"><span></span></div><p class="for">For coacher og terapeuter</p><h3>Veien til suksess</h3><p>Annonser og en enkel tunnel som gir deg bookede samtaler – og salgstrening som gjør samtalene om til kunder.</p><a href="#veien">Les mer om Veien til suksess →</a></article>
       <article class="svc"><div class="ic"><span></span></div><p class="for">For bedrifter, konferanser og nettverk</p><h3>Foredrag</h3><p>Engasjerende foredrag om salg, ledelse og kundeopplevelse – med historier og læring fra 32 år i praksis.</p><a href="#foredrag">Les mer om foredrag →</a></article>
       <article class="svc"><div class="ic"><span></span></div><p class="for">For ledere, salgsteam og selvstendige</p><h3>Kurs</h3><p>Salgskurs og lederutvikling: salgssamtalen, oppfølging, å lede mennesker og å gjøre mål om til handling.</p><a href="#kurs">Les mer om kursene →</a></article>
     </div>
@@ -152,6 +150,7 @@ html{scroll-behavior:smooth}
 <style>
 .veien{background:var(--alt)}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.vimg{margin:28px 0 0;border-radius:20px;overflow:hidden;aspect-ratio:16/10}.vimg img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
 .steps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:12px;counter-reset:s}
 .steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;background:var(--card);border-radius:16px;padding:16px 18px;border:1px solid var(--line)}
 .steps li::before{counter-increment:s;content:counter(s);width:44px;height:44px;border-radius:12px;background:var(--plum);color:var(--blush);display:grid;place-items:center;font:700 20px "Space Grotesk",sans-serif}
@@ -174,7 +173,8 @@ html{scroll-behavior:smooth}
     <div>
       <p class="eyebrow">Veien til suksess</p>
       <h2>Byrået gir deg klikk. Vi gir deg kunder.</h2>
-      <p class="intro">Du er god på faget ditt. Vi hjelper deg å bli like god på å få kunder – uten at du må bruke tiden din på annonser og teknikk.</p>
+      <p class="intro">Du er god på faget ditt. Vi tar annonsene og teknikken, og lærer deg samtalen som gir faste klienter.</p>
+      <figure class="vimg"><img src="rune-jobb.jpg" alt="Rune Gerhardsen jobber ved PC-en" width="900" height="1125" loading="lazy"></figure>
       <ol class="steps">
         <li><span><b>Annonsen</b>treffer drømmeklienten din med hennes egne ord.</span></li>
         <li><span><b>Landingssiden</b>stiller noen få spørsmål som finner de varme henvendelsene.</span></li>
@@ -189,7 +189,7 @@ html{scroll-behavior:smooth}
         <div class="pack"><h3>Etablert</h3><span class="pr">12–15 000 kr</span><p>Flere kanaler, innhold og salgstrening for teamet ditt.</p></div>
       </div>
       <p class="note">Priser per måned, ekskl. mva. Annonsebudsjettet betaler du direkte. Alt settes opp i dine egne kontoer – du eier alt.</p>
-      <div class="beta"><b>Vi tar inn betakunder nå</b><p>Et fåtall gründere får Start-pakken til halv pris i tre måneder, mot tilbakemeldinger underveis.</p><a class="btn" href="https://calendly.com/rune-s-gerhardsen/vekstsamtale-veien-til-suksess">Book en gratis vekstsamtale</a></div>
+      <div class="beta"><b>Vi tar inn betakunder nå</b><p>Et fåtall coacher og terapeuter får Start-pakken til halv pris i tre måneder.</p><a class="btn" href="https://calendly.com/rune-s-gerhardsen/vekstsamtale-veien-til-suksess">Book en gratis vekstsamtale</a></div>
     </div>
   </div>
 </section>
@@ -198,15 +198,20 @@ html{scroll-behavior:smooth}
 .topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
 .topic{border-top:4px solid var(--rose);padding-top:16px}
 .topic p{margin:8px 0 0}
+.fhead{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.fimg{margin:0;border-radius:22px;overflow:hidden;aspect-ratio:4/3;max-width:460px;justify-self:end;width:100%}.fimg img{width:100%;height:100%;object-fit:cover;object-position:60% 30%;display:block}
+@media(max-width:860px){.fhead{grid-template-columns:minmax(0,1fr)}.fimg{justify-self:start;max-width:300px}}
 .fmt{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
 .fmt span{border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px;font-weight:500;color:var(--ink)}
 @media(max-width:860px){.topics{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="foredrag">
   <div class="wrap">
+    <div class="fhead"><div>
     <p class="eyebrow">Foredrag</p>
     <h2>Foredrag som gir energi – og noe å ta med hjem</h2>
-    <p class="intro">Fra kjøpmann til salgssjef og rekrutterer: Rune deler det han har lært om å skape resultater gjennom mennesker. Foredragene tilpasses publikum og anledning.</p>
+    <p class="intro">Fra kjøpmann til salgssjef og rekrutterer: historier og læring om å skape resultater gjennom mennesker.</p></div>
+    <figure class="fimg"><img src="rune-foredrag.jpg" alt="Rune Gerhardsen holder foredrag for en full sal" width="960" height="720" loading="lazy"></figure></div>
     <div class="topics">
       <div class="topic"><h3>Salg som bygger relasjoner</h3><p>Hvorfor de beste selgerne lytter mest – og hvordan du bygger tillit som varer.</p></div>
       <div class="topic"><h3>Ledelse som løfter folk</h3><p>Å se potensialet i hver medarbeider, og gi dem rom til å vokse.</p></div>
@@ -234,7 +239,7 @@ html{scroll-behavior:smooth}
     <div>
       <p class="eyebrow">Kurs</p>
       <h2>Salgskurs og lederutvikling du kan bruke dagen etter</h2>
-      <p class="intro">Bygget på erfaring fra rundt 300 kurs i salg og ledelse. Kurset tar utgangspunkt i øvelser og ekte situasjoner fra deltakernes egen hverdag.</p>
+      <p class="intro">Bygget på rundt 300 kurs i salg og ledelse, med øvelser fra deltakernes egen hverdag.</p>
       <h3 style="margin-top:26px">Salgskurs</h3>
       <ul class="learn">
         <li>Salgssamtalen med MFK – motivasjon, fordel og konsekvens, fra første spørsmål til ja</li>
@@ -245,8 +250,7 @@ html{scroll-behavior:smooth}
       <ul class="learn">
         <li>Å se og utvikle hver enkelt medarbeider</li>
         <li>Tydelige mål som blir til konkrete handlinger</li>
-        <li>Krevende samtaler og konfliktløsning</li>
-        <li>Team som tar ansvar og løfter hverandre</li>
+        <li>Krevende samtaler og team som tar ansvar</li>
       </ul>
     </div>
     <div class="kcard">
@@ -268,8 +272,10 @@ html{scroll-behavior:smooth}
 .photo{margin:0;position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:var(--plum);box-shadow:16px 16px 0 var(--blush)}
 .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
 .photo figcaption{position:absolute;right:12px;bottom:10px;font-size:13px;color:#FBF7F2;background:rgba(43,30,47,.55);padding:2px 8px;border-radius:6px}
+.jeger{margin:22px 0 0;display:grid;grid-template-columns:220px minmax(0,1fr);gap:16px;align-items:center}.jeger img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block}.jeger figcaption{font-size:16px;font-style:italic}
+@media(max-width:520px){.jeger{grid-template-columns:minmax(0,1fr)}.jeger img{max-width:260px}}
 .tl{list-style:none;padding:0;margin:26px 0 0;border-left:2px solid var(--line)}
-.tl li{position:relative;padding:0 0 20px 24px}
+.tl li{position:relative;padding:0 0 12px 24px}
 .tl li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:3px;background:var(--rose)}
 .tl b{color:var(--ink);display:block}
 .tl span{font-size:15px}
@@ -281,14 +287,14 @@ html{scroll-behavior:smooth}
     <div>
       <p class="eyebrow">Om Rune Gerhardsen</p>
       <h2>32 år med salg og ledelse – og like nysgjerrig på mennesker</h2>
-      <p class="intro">Rune startet i salg som 20-åring og ble leder året etter. Siden 2014 har han drevet Human Solutions og holdt rundt 300 kurs i salg og ledelse – alltid med praktiske verktøy som kan brukes i arbeidshverdagen. Han hjelper ledere og medarbeidere å utvikle ferdighetene sine, styrke kunderelasjonene og gjøre mål om til konkrete handlinger. Flere av dem han har ledet, er i dag ledere eller driver egne virksomheter.</p>
-      <p class="intro" style="font-size:17px">Utenom jobben trener Rune mye, og CrossFit er en fast del av hverdagen. Den samme innstillingen tar han med inn i arbeidet: små steg, gjort hver dag, gir store resultater.</p>
+      <p class="intro">Rune startet i salg som 20-åring i REMA 1000. Siden 2014 har han drevet Human Solutions og holdt rundt 300 kurs i salg og ledelse. Flere av dem han har ledet, er i dag ledere eller driver egne virksomheter.</p>
+      <figure class="jeger"><img src="rune-jeger.jpg" alt="Rune som jeger i Hæren på 90-tallet" width="700" height="501" loading="lazy"><figcaption>Det startet på jegerlaget i Hæren, nær grensen mot Russland. Der lærte Rune å stole på laget.</figcaption></figure>
       <ul class="tl">
-        <li><b>Eier og daglig leder, Human Solutions · 2014–i dag</b><span>Rådgivning, kurs og konsulentoppdrag innen salg, ledelse og medarbeiderutvikling.</span></li>
-        <li><b>Partner i executive search · 2024–2026</b><span>Rekruttering og headhunting av ledere, med vekt på riktig match mellom leder, organisasjon og kultur.</span></li>
-        <li><b>Area Sales Manager, IWG · 2019–2024</b><span>Salg og drift av to lokasjoner i Trondheim med eget team. Bygget opp en lokasjon fra oppstart til full utleie det første året, og nådde salgsbudsjettet hvert år.</span></li>
-        <li><b>Kjøpmann, REMA 1000 Kløfta · 2002–2007</b><span>Fullt ansvar for en butikk med rundt 60 millioner i omsetning og 15–20 ansatte.</span></li>
-        <li><b>Styreverv</b><span>Styremedlem i Ranheim Idrettslag og Ranheim Håndball, med sponsoransvar. Tidligere styreleder i Markaplassen barnehage, der økonomien ble snudd til overskudd.</span></li>
+        <li><b>Eier og daglig leder, Human Solutions · 2014–i dag</b></li>
+        <li><b>Partner i executive search · 2024–2026</b></li>
+        <li><b>Area Sales Manager, IWG · 2019–2024</b></li>
+        <li><b>Kjøpmann, REMA 1000 · 2002–2007</b><span>Butikk med flere titalls millioner i omsetning og over 20 ansatte.</span></li>
+        <li><b>Styremedlem, Ranheim Idrettslag og Ranheim Håndball</b></li>
       </ul>
     </div>
   </div>
