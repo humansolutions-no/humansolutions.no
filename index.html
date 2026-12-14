@@ -301,6 +301,41 @@ html{scroll-behavior:smooth}
 </section>
 
 <style>
+.sitat{background:var(--plum);color:#FBF7F2;overflow:hidden}
+.sgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.sitat blockquote{margin:0;font-family:inherit}
+.sitat .qm{font-size:clamp(64px,9vw,110px);line-height:.6;color:#A8435A;font-weight:700;display:block;margin-bottom:12px}
+.sitat .ql{font-size:clamp(30px,4.6vw,56px);line-height:1.12;font-weight:700;letter-spacing:-.01em;margin:0}
+.sitat .ql span{color:#E7B8B5;display:block}
+.sitat footer{background:none;padding:0;border:0;margin-top:26px;color:#E9DCE2;font-size:17px}
+.sitat footer b{color:#FBF7F2;display:block;font-size:20px}
+.mur{width:100%;max-width:300px;justify-self:center;overflow:visible}
+.mur .b,.mur .h{transition:transform .9s cubic-bezier(.2,.8,.2,1),opacity .9s}
+.mur:not(.on) .b{transform:translateY(40px);opacity:0}
+.mur:not(.on) .h{transform:translateY(-60px);opacity:0}
+.mur .b2{transition-delay:.12s}.mur .b3{transition-delay:.24s}.mur .b1{transition-delay:.36s}.mur .h{transition-delay:.7s}
+@media(max-width:860px){.sgrid{grid-template-columns:minmax(0,1fr)}.mur{max-width:150px;justify-self:start;margin-top:8px}}
+@media(prefers-reduced-motion:reduce){.mur .b,.mur .h{transition:none;transform:none!important;opacity:1!important}}
+</style>
+<section class="band sitat" id="sitat" aria-label="Sitat">
+  <div class="wrap sgrid">
+    <blockquote>
+      <span class="qm" aria-hidden="true">«</span>
+      <p class="ql">Å lede andre er én ting. <span>Å lede deg selv er grunnmuren.</span></p>
+      <footer><b>Rune Gerhardsen</b>Fra jegerlaget i Hæren til 32 år med salg og ledelse</footer>
+    </blockquote>
+    <svg class="mur" viewBox="0 0 140 150" aria-hidden="true">
+      <rect class="b b1" x="56" y="112" width="28" height="28" rx="5" fill="#6B4060"/>
+      <rect class="b b2" x="22" y="78" width="28" height="28" rx="5" fill="#4A3550"/>
+      <rect class="b b2" x="56" y="78" width="28" height="28" rx="5" fill="#4A3550"/>
+      <rect class="b b3" x="90" y="78" width="28" height="28" rx="5" fill="#4A3550"/>
+      <circle class="h" cx="70" cy="40" r="24" fill="#A8435A"/>
+    </svg>
+  </div>
+</section>
+<script>(function(){var m=document.querySelector('.mur');if(!m)return;if(!('IntersectionObserver'in window)){m.classList.add('on');return}var o=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){m.classList.add('on');o.disconnect()}})},{threshold:.4});o.observe(m)})();</script>
+
+<style>
 .kontakt{background:var(--plum);color:#E9DCE2}
 .kontakt h2{color:#FBF7F2}.kontakt .eyebrow{color:#E7B8B5}
 .kgrid2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
